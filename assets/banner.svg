@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#16243a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#58a6ff"/>
+      <stop offset="1" stop-color="#a371f7"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#grid)"/>
+
+  <!-- trajectory motif: a figure-8 reference and a tracked path -->
+  <g transform="translate(930 130)" fill="none" stroke-linecap="round">
+    <path d="M0 0 C 60 -80, 160 -80, 160 0 S 60 80, 0 0 S -160 -80, -160 0 S -60 80, 0 0" stroke="#8b949e" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="6 6"/>
+    <path d="M0 0 C 62 -76, 156 -84, 158 -2 S 64 78, 2 2 S -156 -82, -162 2 S -58 76, 0 0" stroke="url(#accent)" stroke-width="3">
+      <animate attributeName="stroke-dasharray" values="0 900;900 0" dur="6s" repeatCount="indefinite"/>
+    </path>
+    <circle r="6" fill="#58a6ff">
+      <animateMotion dur="6s" repeatCount="indefinite" path="M0 0 C 62 -76, 156 -84, 158 -2 S 64 78, 2 2 S -156 -82, -162 2 S -58 76, 0 0"/>
+    </circle>
+  </g>
+
+  <text x="64" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">Vitthal Seth</text>
+  <rect x="66" y="124" width="120" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">Robotics · Reinforcement Learning · Control</text>
+  <text x="64" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">General Engineering (Robotics &amp; AI) · IIT Mandi</text>
+</svg>
