@@ -32,7 +32,7 @@
 <td width="54%" valign="top">
 
 ### 🏁 Blind high-speed locomotion: policy O1
-**Inter IIT Tech Meet 15.0 · xTerra Robotics** · team 1960
+**Inter IIT Tech Meet 15.0 · xTerra Robotics**
 
 A single **blind, proprioceptive PPO policy** for the DHAV-Hy wheeled quadruped: 100 m dash from rest,
 with payload, steering, slopes and obstacles. Trained from random weights through an
