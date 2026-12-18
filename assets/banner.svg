@@ -28,6 +28,6 @@
 
   <text x="64" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f0f6fc">Vitthal Seth</text>
   <rect x="66" y="124" width="120" height="4" rx="2" fill="url(#accent)"/>
-  <text x="64" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">Robotics · Reinforcement Learning · Control</text>
+  <text x="64" y="166" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#c9d1d9">Robotics · DL · RL · Control</text>
   <text x="64" y="202" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">General Engineering (Robotics &amp; AI) · IIT Mandi</text>
 </svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Vitthal Seth: Robotics, Reinforcement Learning, Control"/>
+  <img src="assets/banner.svg" width="100%" alt="Vitthal Seth: Robotics, DL, RL, Control"/>
 </p>
 
 <p align="center">
